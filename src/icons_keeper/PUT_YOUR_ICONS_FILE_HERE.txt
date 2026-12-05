@@ -1,0 +1,3 @@
+Put a file named exactly "icons" (no extension) in this folder, next to service.sh.
+Make it with tools/mtz_to_icons.py from any .mtz theme you own.
+Then zip the contents of this folder and install the zip in ReSukiSU.

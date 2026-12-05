@@ -1,0 +1,6 @@
+id=cannonleo_cts_enabler
+name=CannonLeo Circle to Search Enabler
+version=v1
+versionCode=1
+author=CannonLeo
+description=Sets Google as the contextual search provider so Android starts the Circle to Search service

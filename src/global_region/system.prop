@@ -1,0 +1,6 @@
+ro.product.mod_device=madrid_global
+ro.miui.build.region=global
+ro.miui.region=NG
+ro.vendor.miui.region=NG
+ro.miui.cust_variant=ng
+ro.vendor.miui.cust_variant=ng

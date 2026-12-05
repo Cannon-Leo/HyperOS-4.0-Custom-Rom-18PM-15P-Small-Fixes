@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mi Music Widget Pinner</string>
+    <string-array name="scope"><item>android</item><item>com.miui.voiceassist</item><item>com.miui.player</item><item>com.miui.home</item><item>com.android.systemui</item><item>com.google.android.googlequicksearchbox</item><item>com.google.android.apps.bard</item></string-array>
+</resources>

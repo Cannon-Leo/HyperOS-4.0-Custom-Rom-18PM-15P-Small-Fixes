@@ -1,0 +1,6 @@
+id=cannonleo_icons_keeper
+name=CannonLeo Icons Keeper
+version=v1
+versionCode=1
+author=CannonLeo
+description=Applies the icons file inside this module to HyperOS and puts it back if the system resets it
